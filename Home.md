@@ -6,7 +6,7 @@ depfp.out, depth.out, velfp.out, timeto1ft.out, and wselev.out.
 
 All FLO-2D output files are listed and described in the Chapter 5 of the Data Input Manual. It is installed on your computer with the software.
 
-To use FLO-2D Rasterizor, Install the plugin and run it from the Plugin Menu or the Plugin Toolbar.
+To use FLO-2D Rasterizor, install the plugin and run it from the Plugin Menu or the Plugin Toolbar.
 
 ![image](https://github.com/FLO-2DKaren/FLO-2D-Rasterizor/assets/20424460/4a8ab74b-b8c1-4341-84cd-356cecb6f11d)
 
