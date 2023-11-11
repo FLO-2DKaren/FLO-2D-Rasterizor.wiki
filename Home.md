@@ -10,7 +10,7 @@ To use FLO-2D Rasterizor, install the plugin and run it from the Plugin Menu or 
 
 ![image](https://github.com/FLO-2DKaren/FLO-2D-Rasterizor/assets/20424460/4a8ab74b-b8c1-4341-84cd-356cecb6f11d)
 
-It requires the follwoing:
+It requires the following:
 
 1. Input file from a finished FLO-2D run.
 2. Coordinate Projection (defaults to project CRS).
