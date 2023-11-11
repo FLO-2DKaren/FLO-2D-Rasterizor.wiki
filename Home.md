@@ -18,7 +18,7 @@ It requires the follwoing:
 4. Output Directory where the raster LayerName.tif files are stored. 
 5. Style
 
-![image](https://github.com/FLO-2DKaren/FLO-2D-Rasterizor/assets/20424460/bb70322e-d4ec-4f5f-87d6-0f3cae836de7)
+![image](https://github.com/FLO-2DKaren/FLO-2D-Rasterizor/assets/20424460/0b362551-3e3b-465e-b07d-82adc2963eb2)
 
 The style is automatically set as a linear distribution from the min to max value and given a color.
 
